@@ -6,7 +6,7 @@ Prep for classes. A collection of projects.
 
 A single-player hangman game featuring Grateful Dead song titles and multiple other categories. Available as both a Python console game and a mobile-friendly HTML/JS version.
 
-- **Play online**: [https://toddaerickson.github.io/hello-worlds/](https://toddaerickson.github.io/hello-worlds/)
+- **Play online**: [https://toddaerickson.github.io/hangman/](https://toddaerickson.github.io/hangman/)
 - **Console version**: `python hangman.py`
 - **Tests**: `python -m pytest test_hangman.py`
 
